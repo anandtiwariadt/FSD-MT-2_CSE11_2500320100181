@@ -2,9 +2,9 @@
   "name": "hotel-room-booking-backend",
   "version": "1.0.0",
   "description": "Hotel Room Booking Management System REST API by ANAND TIWARI",
-  "main": "server.js",
+  "main": "expressserver.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node expressserver.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",
